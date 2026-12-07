@@ -28,3 +28,8 @@ It allows users to create Person, Employee, and Manager objects and display thei
 - Display Employee details.
 - Display Manager details.
 - Exit the program.
+
+ # output
+![project screenshot] (image/ss 1.jpg)
+![project screenshot] (image/ss 2.jpg)
+![project screenshot] (image/ss 3.jpg)
