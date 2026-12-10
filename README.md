@@ -30,8 +30,8 @@ It allows users to create Person, Employee, and Manager objects and display thei
 - Exit the program.
 
 # output
-![project screenshot](image/ss 1.jpg)
-![project screenshot](image/ss 2.jpg)
-![project screenshot](image/ss 3.jpg)
+![project screenshot](ss%201.jpg)
+![project screenshot](ss%202.jpg)
+![project screenshot](ss%203.jpg)
 
 
